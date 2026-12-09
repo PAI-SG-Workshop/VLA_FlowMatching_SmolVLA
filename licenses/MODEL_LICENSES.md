@@ -16,5 +16,5 @@ The Apache-2.0 text is in `licenses/transformers_LICENSE.txt`.
 | --- | --- | --- |
 | InternVL3.5 2B | `OpenGVLab/InternVL3_5-2B-HF` | Apache-2.0 |
 | Qwen3-VL 2B | `Qwen/Qwen3-VL-2B-Instruct` | Apache-2.0 |
-| PaliGemma 2 3B (tensor test only, no weights released) | `google/paligemma2-3b-pt-224` | Gemma Terms of Use (gated) |
-| X-VLA base (tensor test only, no weights released) | `lerobot/xvla-base` | see model card |
+| PaliGemma 2 3B (224) | `google/paligemma2-3b-pt-224` | Gemma Terms of Use (gated); released fine-tunes are Model Derivatives of Gemma - see `GEMMA_NOTICE.txt` in that repository |
+| X-VLA base (policy) | `lerobot/xvla-base` | Apache-2.0 |
